@@ -1,0 +1,39 @@
+2025-09-14 22:42:01,087 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:42:01,095 - __main__ - INFO - 🚀 Starting MCP Calculator Server...
+2025-09-14 22:45:05,520 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:45:05,525 - server - INFO - ➕ 4 + 5 = 9
+2025-09-14 22:45:05,525 - server - INFO - ➖ 10 - 3 = 7
+2025-09-14 22:45:05,526 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:45:05,526 - math_agent - INFO - 🔍 Processing query: 'Add 4 and 5'
+2025-09-14 22:51:18,752 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:51:57,717 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:52:05,137 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourcesRequest
+2025-09-14 22:52:23,121 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-09-14 22:52:48,819 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-09-14 22:52:48,820 - server_module - INFO - ➕ 6 + 112 = 118
+2025-09-14 22:55:01,635 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:55:19,727 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:55:30,879 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:56:55,901 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:57:03,653 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 22:57:25,181 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourcesRequest
+2025-09-14 22:57:31,415 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-09-14 22:57:50,154 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-09-14 22:57:50,154 - server_module - INFO - ➖ 150 - 20 = 130
+2025-09-14 23:00:59,978 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:01:28,480 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:05:48,932 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:05:48,932 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:05:58,235 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:05:58,236 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:09:24,581 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourcesRequest
+2025-09-14 23:09:39,602 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:09:39,602 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:09:48,162 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:09:48,162 - math_agent - INFO - 🤖 MathAgent initialized
+2025-09-14 23:09:52,300 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourcesRequest
+2025-09-14 23:10:00,311 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourceTemplatesRequest
+2025-09-14 23:10:14,370 - mcp.server.lowlevel.server - INFO - Processing request of type ReadResourceRequest
+2025-09-14 23:10:14,373 - math_agent - INFO - 👋 Greeting generated for: Prakash
+2025-09-14 23:10:25,916 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-09-14 23:10:45,504 - mcp.server.lowlevel.server - INFO - Processing request of type PingRequest
